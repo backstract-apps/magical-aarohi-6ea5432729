@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: magical-aarohi-6ea5432729-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: magical-aarohi-6ea5432729
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
